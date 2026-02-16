@@ -1,0 +1,11 @@
+Course Code,Course Name,Credits,Prerequisites,Description,Department
+CS101,Introduction to Computer Science,3,None,Fundamental concepts of programming and computer science,Computer Science
+CS201,Data Structures and Algorithms,4,CS101,Advanced programming concepts including data structures and algorithms,Computer Science
+MATH101,Calculus I,4,None,Differential and integral calculus of functions of one variable,Mathematics
+MATH201,Calculus II,4,MATH101,Techniques of integration and infinite series,Mathematics
+ENG101,English Composition,3,None,Academic writing and critical thinking skills,English
+HIST101,World History,3,None,Survey of world civilizations from ancient to modern times,History
+PHYS101,General Physics I,4,MATH101,Mechanics and thermodynamics with laboratory,Physics
+CHEM101,General Chemistry,4,None,Fundamental principles of chemistry with laboratory,Chemistry
+BIO101,General Biology,4,None,Introduction to biological principles and processes,Biology
+ECON101,Principles of Economics,3,None,Basic microeconomic and macroeconomic principles,Economics
